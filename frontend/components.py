@@ -15,87 +15,364 @@ MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024
 MIN_IMAGE_DIM = 128  # Minimum width/height in pixels
 
 DISCLAIMER_EN = (
-    "⚠️ **Decision-Support Only:** This is an AI-assisted screening result, "
+    "<strong>Decision-Support Only:</strong> This is an AI-assisted screening result, "
     "not a confirmed diagnosis. Always consult a local agriculture officer or "
     "qualified plant pathologist before applying any chemical treatment."
 )
 
 DISCLAIMER_UR = (
-    "⚠️ **صرف رہنمائی کے لیے (Decision-Support Only):** یہ مصنوعی ذہانت (AI) کی "
+    "<strong>صرف رہنمائی کے لیے (Decision-Support Only):</strong> یہ مصنوعی ذہانت (AI) کی "
     "مدد سے کیا گیا ابتدائی جائزہ ہے، حتمی تشخیص نہیں۔ کسی بھی کیمیائی اسپرے یا دوا کے "
     "استعمال سے پہلے اپنے علاقے کے زراعت افسر یا ماہر سے ضرور مشورہ کریں۔"
 )
 
 
 # ---------------------------------------------------------------------------
-# Styling (Mobile-Friendly, High Contrast & Urdu RTL)
+# Modern Agri-Tech Theme, Mobile-Friendly CSS & Urdu RTL Support
 # ---------------------------------------------------------------------------
 def inject_custom_css() -> None:
-    """Inject clean, high-contrast mobile-friendly CSS with Urdu RTL support."""
+    """Inject clean, high-contrast Agri-Tech CSS with Urdu RTL support."""
     st.markdown(
         """
         <style>
-        /* High-contrast readable layout on mobile and desktop */
+        /* Import clean fonts (Urdu Nastaliq + Modern UI Sans) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap');
+
+        /* App Background & Typography */
+        .stApp {
+            background: linear-gradient(180deg, #F2F7F3 0%, #F7FAF7 45%, #EEF4EF 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #1A2E1E;
+        }
+
         .block-container {
-            padding-top: 1.5rem;
+            padding-top: 1.25rem;
             padding-bottom: 3rem;
             max-width: 780px;
         }
-        .stButton > button {
-            min-height: 48px;
-            font-weight: 600;
-            border-radius: 10px;
+
+        /* Sidebar Subtle Green Tint */
+        section[data-testid="stSidebar"] {
+            background-color: #FFFFFF;
+            border-right: 1px solid #DCE7DD;
         }
-        .cg-card {
-            background-color: #f8faf8;
-            border: 1px solid #d7e3d4;
-            border-radius: 12px;
-            padding: 1rem 1.15rem;
-            margin-bottom: 1rem;
+
+        /* Top Hero Banner */
+        .cg-hero {
+            background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 65%, #388E3C 100%);
+            color: #FFFFFF;
+            border-radius: 18px;
+            padding: 1.5rem 1.6rem;
+            margin-bottom: 1.1rem;
+            box-shadow: 0 10px 26px rgba(27, 94, 32, 0.18);
+            position: relative;
+            overflow: hidden;
         }
-        .cg-demo-badge {
+        .cg-hero-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.45rem;
+        }
+        .cg-hero-badge {
             display: inline-block;
-            background-color: #fff4d6;
-            color: #7a4f01;
-            border: 1px solid #f0c36d;
+            background: rgba(255, 255, 255, 0.18);
+            color: #FFFFFF;
+            border: 1px solid rgba(255, 255, 255, 0.35);
             border-radius: 999px;
             padding: 0.2rem 0.75rem;
-            font-size: 0.85rem;
-            font-weight: 700;
-            margin-bottom: 0.6rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
         }
-        .cg-disclaimer-en {
-            background-color: #fff5f5;
-            border-left: 5px solid #c53030;
-            padding: 0.85rem 1rem;
-            border-radius: 8px;
-            color: #4a1c1c;
-            font-size: 0.95rem;
+        .cg-hero h1 {
+            margin: 0;
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: #FFFFFF !important;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+        .cg-hero p {
+            margin: 0.45rem 0 0 0;
+            font-size: 0.98rem;
+            color: #E8F5E9;
+            line-height: 1.5;
+        }
+
+        /* Crisp White Cards */
+        .cg-card {
+            background-color: #FFFFFF;
+            border: 1px solid #D9E5DA;
+            border-radius: 16px;
+            padding: 1.25rem 1.35rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 14px rgba(27, 94, 32, 0.06);
+        }
+        .cg-card-title {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #1B5E20;
+            margin: 0 0 0.75rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .cg-subcard {
+            background-color: #F6FAF6;
+            border: 1px solid #DCE7DD;
+            border-radius: 12px;
+            padding: 0.9rem 1.05rem;
             margin-top: 0.75rem;
+        }
+
+        /* Large, Mobile-Friendly Primary & Secondary Buttons */
+        .stButton > button {
+            width: 100%;
+            min-height: 52px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 12px;
+            transition: all 0.2s ease;
+            box-shadow: 0 3px 10px rgba(27, 94, 32, 0.12);
+        }
+        .stButton > button[kind="primary"] {
+            background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%);
+            border: none;
+            color: #FFFFFF;
+        }
+        .stButton > button[kind="primary"]:hover {
+            background: linear-gradient(135deg, #154A19 0%, #256628 100%);
+            box-shadow: 0 6px 16px rgba(27, 94, 32, 0.24);
+            transform: translateY(-1px);
+        }
+        .stButton > button[kind="secondary"] {
+            background-color: #FFFFFF;
+            color: #1B5E20;
+            border: 1.5px solid #2E7D32;
+        }
+        .stButton > button[kind="secondary"]:hover {
+            background-color: #E8F5E9;
+        }
+        .stButton > button:disabled {
+            background: #CFD8D0 !important;
+            color: #5C6B5E !important;
+            box-shadow: none !important;
+        }
+
+        /* Tabs Styling */
+        .stTabs [data-baseweb="tab-list"] {
+            gap: 0.5rem;
+            background-color: #EDF3EE;
+            padding: 0.35rem;
+            border-radius: 12px;
+        }
+        .stTabs [data-baseweb="tab"] {
+            flex: 1;
+            justify-content: center;
+            border-radius: 9px;
+            font-weight: 600;
+            color: #2E4A31;
+            padding: 0.55rem 0.75rem;
+        }
+        .stTabs [aria-selected="true"] {
+            background-color: #FFFFFF !important;
+            color: #1B5E20 !important;
+            box-shadow: 0 2px 6px rgba(27, 94, 32, 0.1);
+        }
+
+        /* Metrics Cards */
+        div[data-testid="stMetric"] {
+            background-color: #F4F9F4;
+            border: 1px solid #D4E4D5;
+            border-radius: 12px;
+            padding: 0.85rem 1rem;
+        }
+        div[data-testid="stMetricLabel"] {
+            color: #3E5A41 !important;
+            font-weight: 600 !important;
+            font-size: 0.85rem !important;
+        }
+        div[data-testid="stMetricValue"] {
+            color: #1B5E20 !important;
+            font-weight: 800 !important;
+            font-size: 1.35rem !important;
+        }
+
+        /* Progress Bars (Top-3 Candidates) */
+        .stProgress > div > div > div > div {
+            background-color: #2E7D32 !important;
+            border-radius: 999px;
+        }
+
+        /* Distinct Status & Safety Badges */
+        .cg-badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
             margin-bottom: 0.75rem;
         }
-        .urdu-rtl {
-            direction: rtl;
-            text-align: right;
-            font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", Arial, sans-serif;
-            line-height: 2.05;
-            font-size: 1.08rem;
+        .cg-demo-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background-color: #FFF8E1;
+            color: #7A4F01;
+            border: 1.5px solid #F0B429;
+            border-radius: 999px;
+            padding: 0.28rem 0.85rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        .cg-status-badge-ok {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background-color: #E8F5E9;
+            color: #1B5E20;
+            border: 1.5px solid #4CAF50;
+            border-radius: 999px;
+            padding: 0.28rem 0.85rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        .cg-status-badge-warn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background-color: #FFF3E0;
+            color: #9A3412;
+            border: 1.5px solid #F97316;
+            border-radius: 999px;
+            padding: 0.28rem 0.85rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        /* High-Contrast Disclaimer & Uncertainty Boxes */
+        .cg-disclaimer-en {
+            background-color: #FEF2F2;
+            border: 1px solid #FECACA;
+            border-left: 6px solid #B91C1C;
+            padding: 0.95rem 1.1rem;
+            border-radius: 12px;
+            color: #5C1414;
+            font-size: 0.95rem;
+            line-height: 1.55;
+            margin: 0.85rem 0;
+            box-shadow: 0 2px 8px rgba(185, 28, 28, 0.06);
         }
         .cg-disclaimer-ur {
             direction: rtl;
             text-align: right;
-            background-color: #fff5f5;
-            border-right: 5px solid #c53030;
-            padding: 0.9rem 1.05rem;
-            border-radius: 8px;
-            color: #4a1c1c;
-            font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", Arial, sans-serif;
-            line-height: 2.0;
+            background-color: #FEF2F2;
+            border: 1px solid #FECACA;
+            border-right: 6px solid #B91C1C;
+            padding: 1rem 1.2rem;
+            border-radius: 12px;
+            color: #5C1414;
+            font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', sans-serif;
+            line-height: 1.95;
             font-size: 1.05rem;
-            margin-top: 0.75rem;
+            margin: 0.85rem 0;
+            box-shadow: 0 2px 8px rgba(185, 28, 28, 0.06);
+        }
+        .cg-uncertain-box {
+            background-color: #FFF7ED;
+            border: 1.5px solid #FDBA74;
+            border-left: 6px solid #EA580C;
+            border-radius: 12px;
+            padding: 1rem 1.15rem;
+            color: #7C2D12;
+            margin-bottom: 0.85rem;
+        }
+        .cg-uncertain-box strong {
+            font-size: 1.03rem;
+            color: #9A3412;
+        }
+
+        /* Proper Urdu RTL Advisory Container */
+        .urdu-rtl {
+            direction: rtl;
+            text-align: right;
+            font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', sans-serif;
+            line-height: 1.95;
+            font-size: 1.08rem;
+            color: #1A2E1E;
+        }
+        .urdu-rtl ul {
+            padding-right: 1.4rem;
+            padding-left: 0;
+            margin: 0.5rem 0 0.85rem 0;
+        }
+        .urdu-rtl li {
+            margin-bottom: 0.45rem;
+        }
+        .cg-source-pill {
+            display: inline-block;
+            background-color: #EDF3EE;
+            color: #2E4A31;
+            border: 1px solid #C8DACB;
+            border-radius: 8px;
+            padding: 0.25rem 0.65rem;
+            font-size: 0.82rem;
+            font-weight: 500;
             margin-bottom: 0.75rem;
         }
+
+        /* Radio Group Touch Spacing */
+        div[data-testid="stRadio"] label {
+            font-size: 0.96rem;
+            font-weight: 500;
+            color: #1A2E1E;
+        }
+
+        /* Mobile Tweaks */
+        @media (max-width: 640px) {
+            .block-container {
+                padding-left: 0.85rem;
+                padding-right: 0.85rem;
+                padding-top: 0.75rem;
+            }
+            .cg-hero {
+                padding: 1.2rem 1.15rem;
+                border-radius: 14px;
+            }
+            .cg-hero h1 {
+                font-size: 1.55rem;
+            }
+            .cg-card {
+                padding: 1rem 1rem;
+                border-radius: 14px;
+            }
+        }
         </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def render_header(lang: str) -> None:
+    """Render modern Agri-Tech top banner."""
+    if lang == "Urdu":
+        subtitle = "AI کی مدد سے فصل کی بیماری کی ابتدائی شناخت اور کسان رہنمائی نظام"
+        badge = "🌾 ایگری ٹیک ڈیسک ٹاپ و موبائل"
+    else:
+        subtitle = "AI-Assisted Crop Disease Screening & Source-Grounded Farmer Advisory"
+        badge = "🌾 Agri-Tech Decision Support"
+
+    st.markdown(
+        f"""
+        <div class="cg-hero">
+            <div class="cg-hero-top">
+                <span class="cg-hero-badge">{badge}</span>
+            </div>
+            <h1>🌿 CropGuard AI</h1>
+            <p>{subtitle}</p>
+        </div>
         """,
         unsafe_allow_html=True,
     )
@@ -133,7 +410,7 @@ def validate_image_file(uploaded_file) -> Tuple[bool, Optional[Image.Image], str
 
     try:
         image = Image.open(BytesIO(file_bytes))
-        image.verify()  # Verify integrity
+        image.verify()
         image = Image.open(BytesIO(file_bytes)).convert("RGB")
     except (UnidentifiedImageError, OSError, SyntaxError):
         return (
@@ -151,7 +428,7 @@ def validate_image_file(uploaded_file) -> Tuple[bool, Optional[Image.Image], str
             f"Please upload a clearer photo of at least {MIN_IMAGE_DIM}×{MIN_IMAGE_DIM}px.",
         )
 
-    return True, image, "Image validated successfully."
+    return True, image, f"Image ready for analysis ({width}×{height}px)."
 
 
 # ---------------------------------------------------------------------------
@@ -222,10 +499,9 @@ def get_mock_prediction(scenario: str) -> Dict[str, Any]:
             ],
             "needs_user_review": False,
             "warnings": [],
-            "gradcam_base64": None,  # Optional P1 heatmap (None when not generated)
+            "gradcam_base64": None,
         }
 
-    # Low-confidence / uncertain scenario
     return {
         "is_demo": True,
         "status": "uncertain",
@@ -311,15 +587,15 @@ def format_label(raw_label: str) -> str:
 
 
 def render_disclaimer(lang: str) -> None:
-    """Always render the mandatory expert-consultation disclaimer."""
+    """Always render the mandatory high-contrast expert-consultation disclaimer."""
     if lang == "Urdu":
         st.markdown(
-            f'<div class="cg-disclaimer-ur">{DISCLAIMER_UR}</div>',
+            f'<div class="cg-disclaimer-ur">⚠️ {DISCLAIMER_UR}</div>',
             unsafe_allow_html=True,
         )
     else:
         st.markdown(
-            f'<div class="cg-disclaimer-en">{DISCLAIMER_EN}</div>',
+            f'<div class="cg-disclaimer-en">⚠️ {DISCLAIMER_EN}</div>',
             unsafe_allow_html=True,
         )
 
@@ -344,35 +620,58 @@ def render_gradcam(gradcam_base64: Optional[str]) -> None:
 
 
 def render_advisory(advisory: Dict[str, Any], lang: str) -> None:
-    """Render English or Urdu (RTL) source-grounded advisory cleanly."""
-    if advisory.get("is_demo"):
-        st.markdown('<span class="cg-demo-badge">Demo Example</span>', unsafe_allow_html=True)
-
-    st.subheader("Advisory & Safe Next Steps" if lang == "English" else "رہنمائی اور محفوظ اگلے اقدامات")
-    st.caption(f"Source: {advisory.get('source_title', 'Verified Knowledge Base')}")
+    """Render English or Urdu (RTL) source-grounded advisory inside a polished card."""
+    title = (
+        "📋 3. Advisory & Safe Next Steps"
+        if lang == "English"
+        else "📋 3. رہنمائی اور محفوظ اگلے اقدامات"
+    )
+    source = advisory.get("source_title", "Verified Knowledge Base")
+    demo_html = (
+        '<div class="cg-badge-row"><span class="cg-demo-badge">🧪 Demo Example</span></div>'
+        if advisory.get("is_demo")
+        else ""
+    )
 
     if lang == "Urdu":
         ur = advisory.get("ur", {})
         steps_html = "".join(f"<li>{step}</li>" for step in ur.get("cultural_steps", []))
         st.markdown(
             f"""
-            <div class="cg-card urdu-rtl">
-                <p><strong>خلاصہ / علامات:</strong> {ur.get("summary", "")}</p>
-                <p><strong>فوری حفاظتی اقدامات:</strong></p>
-                <ul>{steps_html}</ul>
-                <p><strong>بچاؤ:</strong> {ur.get("prevention", "")}</p>
-                <p><strong>کیمیائی دوا سے متعلق نوٹ:</strong> {ur.get("chemical_note", "")}</p>
+            <div class="cg-card">
+                <div class="cg-card-title">{title}</div>
+                {demo_html}
+                <div class="cg-source-pill">📚 Source: {source}</div>
+                <div class="cg-subcard urdu-rtl">
+                    <p><strong>خلاصہ / علامات:</strong> {ur.get("summary", "")}</p>
+                    <p><strong>تجویز کردہ غیر کیمیائی اقدامات:</strong></p>
+                    <ul>{steps_html}</ul>
+                    <p><strong>بچاؤ کی تدابیر:</strong> {ur.get("prevention", "")}</p>
+                    <p><strong>کیمیائی دوا سے متعلق نوٹ:</strong> {ur.get("chemical_note", "")}</p>
+                </div>
             </div>
             """,
             unsafe_allow_html=True,
         )
     else:
         en = advisory.get("en", {})
-        st.markdown('<div class="cg-card">', unsafe_allow_html=True)
-        st.markdown(f"**Summary / Symptoms:** {en.get('summary', '')}")
-        st.markdown("**Recommended Non-Chemical Steps:**")
-        for step in en.get("cultural_steps", []):
-            st.markdown(f"- {step}")
-        st.markdown(f"**Prevention:** {en.get('prevention', '')}")
-        st.markdown(f"**Chemical Safety Note:** {en.get('chemical_note', '')}")
-        st.markdown("</div>", unsafe_allow_html=True)
+        steps_html = "".join(f"<li>{step}</li>" for step in en.get("cultural_steps", []))
+        st.markdown(
+            f"""
+            <div class="cg-card">
+                <div class="cg-card-title">{title}</div>
+                {demo_html}
+                <div class="cg-source-pill">📚 Source: {source}</div>
+                <div class="cg-subcard">
+                    <p><strong>Summary / Symptoms:</strong> {en.get("summary", "")}</p>
+                    <p><strong>Recommended Non-Chemical Steps:</strong></p>
+                    <ul style="margin-top:0.25rem; margin-bottom:0.75rem; padding-left:1.25rem;">
+                        {steps_html}
+                    </ul>
+                    <p><strong>Prevention:</strong> {en.get("prevention", "")}</p>
+                    <p style="margin-bottom:0;"><strong>Chemical Safety Note:</strong> {en.get("chemical_note", "")}</p>
+                </div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
