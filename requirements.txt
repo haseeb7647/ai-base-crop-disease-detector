@@ -1,0 +1,12 @@
+streamlit
+fastapi
+uvicorn
+pillow
+numpy
+chromadb
+groq
+langgraph
+langchain
+pydantic
+requests
+python-multipart
