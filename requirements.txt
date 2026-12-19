@@ -10,3 +10,4 @@ langchain
 pydantic
 requests
 python-multipart
+tensorflow
