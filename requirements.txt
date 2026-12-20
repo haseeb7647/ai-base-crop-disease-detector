@@ -4,7 +4,8 @@ uvicorn
 pillow
 numpy
 chromadb
-groq
+google-genai
+python-dotenv
 langgraph
 langchain
 pydantic
