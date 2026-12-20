@@ -1,3 +1,13 @@
-streamlit>=1.38.0
-requests>=2.31.0
-Pillow>=10.3.0
+streamlit
+fastapi
+uvicorn
+pillow
+numpy
+chromadb
+groq
+langgraph
+langchain
+pydantic
+requests
+python-multipart
+tensorflow
