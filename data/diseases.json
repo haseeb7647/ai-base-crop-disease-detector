@@ -1,14 +1,68 @@
 {
-  "Tomato_Early_Blight": {
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "disease": "Early blight",
+    "causal_organism": "Alternaria solani",
+    "symptoms": "Older leaves show brown spots with concentric target rings; yellowing/defoliation; tubers may have dark sunken lesions.",
+    "causes_and_favorable_conditions": "Fungus survives in infected debris/soil and volunteer hosts; spores spread by wind and rain; warm humid weather and stressed plants favor disease.",
+    "organic_non_chemical_management": "Remove volunteer potatoes and infected debris; maintain balanced fertility and irrigation; use clean seed; compost crop residue properly.",
+    "chemical_treatment_caution": "Use locally registered potato early-blight fungicide when disease risk warrants; rotate FRAC groups and obey label, resistance and pre-harvest requirements.",
+    "prevention": "Certified seed; 2–3 year rotation away from potato/tomato; control volunteers; avoid plant stress; choose tolerant cultivars; scout lower canopy.",
+    "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+  },
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "disease": "Late blight",
+    "causal_organism": "Phytophthora infestans",
+    "symptoms": "Water-soaked/olive-brown leaf blotches not limited by veins; white growth in humid weather; rapid foliage collapse; tubers develop brown/purple lesions and dry rot.",
+    "causes_and_favorable_conditions": "Infected seed tubers, cull piles, volunteers and windborne spores; cool wet weather favors explosive spread.",
+    "organic_non_chemical_management": "Rogue/destroy infected plants and cull piles; hill soil to protect tubers; harvest only after vines are dead and skin set; organic copper may suppress but is not a cure.",
+    "chemical_treatment_caution": "Use locally registered late-blight fungicides preventively and during risk periods; select products effective on oomycetes and rotate FRAC groups. Follow label exactly.",
+    "prevention": "Certified healthy seed; resistant varieties; destroy volunteers/cull piles; crop rotation; avoid overhead irrigation; monitor local disease warnings.",
+    "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+  },
+  "Tomato___Bacterial_spot": {
     "crop": "Tomato",
-    "disease_en": "Tomato Early Blight",
-    "disease_ur": "ٹماٹر کا اگیتا جھلساؤ",
-    "symptoms": "Dark brown spots with concentric rings on older lower leaves, yellowing around spots, and leaf drop.",
-    "causes": "Fungus (Alternaria solani) that spreads in warm, humid weather and through splashing water.",
-    "safe_management": "Remove and destroy infected lower leaves. Avoid overhead watering; water at the base of the plant. Improve airflow by spacing plants properly.",
-    "prevention": "Use disease-free seeds, rotate crops every 2–3 years, and apply mulch to prevent soil splashing onto leaves.",
-    "sources": [
-      "University of Minnesota Extension – Early Blight of Tomato"
-    ]
+    "disease": "Bacterial spot",
+    "causal_organism": "Xanthomonas spp. (several species)",
+    "symptoms": "Small brown leaf spots often with yellow halos; centers may fall out; raised/scabby spots on fruit; defoliation in severe cases.",
+    "causes_and_favorable_conditions": "Bacteria carried on seed/transplants and crop residue; spread by rain splash, tools and handling; warm wet weather favors outbreaks.",
+    "organic_non_chemical_management": "Remove badly infected plants/residue; avoid handling wet plants; sanitize tools; use clean seed. Copper-based organic products may provide partial suppression only; copper resistance can occur.",
+    "chemical_treatment_caution": "Copper formulations or other bactericides only if registered and label-listed for tomato/bacterial spot in your country; efficacy can be limited. Avoid unlabelled antibiotics.",
+    "prevention": "Use certified disease-free seed/transplants; rotate 2 years away from tomato/pepper; drip irrigation; avoid overhead watering; sanitize stakes/tools; choose resistant varieties where available.",
+    "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+  },
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "disease": "Early blight",
+    "causal_organism": "Alternaria solani / A. tomatophila",
+    "symptoms": "Older lower leaves develop brown circular spots with target-like rings and yellow halos; stems and fruit may show dark lesions.",
+    "causes_and_favorable_conditions": "Fungal pathogens survive in infected crop debris/soil and spread by splashing water; warm, humid weather and leaf wetness favor infection.",
+    "organic_non_chemical_management": "Remove lower infected leaves and crop debris; mulch to reduce soil splash; compost only if hot-composting is reliable; improve airflow. No home-made spray is a dependable cure.",
+    "chemical_treatment_caution": "If disease is progressing, use a locally registered tomato fungicide labelled for early blight (often protectant products such as chlorothalonil or copper, where permitted); rotate FRAC groups and follow label/pre-harvest interval.",
+    "prevention": "Rotate out of tomato/potato/pepper for 2–3 years; use resistant/tolerant varieties; stake/space plants; water at soil level; avoid working wet plants.",
+    "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "disease": "Late blight",
+    "causal_organism": "Phytophthora infestans (oomycete/water mold)",
+    "symptoms": "Large irregular dark brown/green-gray leaf blotches; white growth in humid weather; dark stem lesions; firm brown fruit rot.",
+    "causes_and_favorable_conditions": "Infected transplants or potato tubers, volunteer potatoes and airborne spores; cool, wet weather and long leaf-wetness periods drive rapid spread.",
+    "organic_non_chemical_management": "Remove and bag infected plants promptly; destroy volunteer potatoes and cull piles; avoid overhead irrigation. Organic copper products may suppress but do not cure; follow organic certification rules.",
+    "chemical_treatment_caution": "Urgent: use a locally registered late-blight fungicide labelled for tomato and rotate modes of action; oomycete-specific active ingredients may be needed. Apply preventively per label; no universal product/dose.",
+    "prevention": "Plant healthy transplants; scout frequently; avoid planting near potato cull piles; improve airflow; destroy infected material; follow regional late-blight alerts.",
+    "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "disease": "Septoria leaf spot",
+    "causal_organism": "Septoria lycopersici",
+    "symptoms": "Many small round leaf spots with pale/gray centers and dark margins, often tiny black specks; starts on lower leaves; leaves yellow and drop.",
+    "causes_and_favorable_conditions": "Fungus survives on infected debris and related weeds; spores splash from soil during rain/irrigation; prolonged leaf wetness favors disease.",
+    "organic_non_chemical_management": "Remove infected lower leaves and debris; mulch; stake plants; water at soil level; keep weeds down.",
+    "chemical_treatment_caution": "If needed, use a locally registered tomato fungicide labelled for Septoria; protectant fungicides may reduce new infections. Follow label and rotate FRAC groups.",
+    "prevention": "Rotate 2–3 years; use clean transplants; space plants; avoid overhead irrigation; remove volunteer tomatoes and nightshade weeds.",
+    "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management"
   }
 }

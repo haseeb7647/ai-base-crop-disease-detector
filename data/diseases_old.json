@@ -1,0 +1,14 @@
+{
+  "Tomato_Early_Blight": {
+    "crop": "Tomato",
+    "disease_en": "Tomato Early Blight",
+    "disease_ur": "ٹماٹر کا اگیتا جھلساؤ",
+    "symptoms": "Dark brown spots with concentric rings on older lower leaves, yellowing around spots, and leaf drop.",
+    "causes": "Fungus (Alternaria solani) that spreads in warm, humid weather and through splashing water.",
+    "safe_management": "Remove and destroy infected lower leaves. Avoid overhead watering; water at the base of the plant. Improve airflow by spacing plants properly.",
+    "prevention": "Use disease-free seeds, rotate crops every 2–3 years, and apply mulch to prevent soil splashing onto leaves.",
+    "sources": [
+      "University of Minnesota Extension – Early Blight of Tomato"
+    ]
+  }
+}

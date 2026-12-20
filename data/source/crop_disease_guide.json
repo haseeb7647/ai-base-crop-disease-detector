@@ -1,0 +1,318 @@
+{
+  "title": "Crop Disease Field Guide — Tomato, Potato & Corn",
+  "metadata": {
+    "total_diseases": 17,
+    "disease_counts": {
+      "tomato": 6,
+      "potato": 5,
+      "corn": 6
+    },
+    "overview_and_notes": [
+      "Crop Disease Field Guide — Tomato, Potato & Corn",
+      "What is included",
+      "16 common diseases: 6 tomato, 5 potato and 5 corn.",
+      "Each disease includes field symptoms, cause, organic/non-chemical management, chemical-treatment guidance, prevention and a reliable reference link.",
+      "Use this as a scouting and learning guide, not as a diagnosis. Similar symptoms can have different causes; confirm uncertain cases with a local agriculture extension/lab.",
+      "Chemical safety: active ingredients and registrations vary by country and crop. Use only a product currently registered for the crop + disease in your country. Follow label dose, PPE, re-entry interval, pre-harvest interval, resistance-rotation instructions and local regulations. Never mix products unless the label permits.",
+      "Organic does not mean risk-free. Use only products approved by your organic certifier/local authority. Copper may suppress some bacterial/fungal diseases but can injure plants and build up in soil; it is not a cure.",
+      "Disease counts",
+      "Corn — 6.0",
+      "Potato — 5.0",
+      "Tomato — 6.0",
+      "Source policy",
+      "References are university extension and FAO pages. A source may describe identification/management but may not endorse every treatment option in this guide; chemical advice is deliberately generic where local registrations differ."
+    ]
+  },
+  "crops": {
+    "tomato": [
+      {
+        "crop": "Tomato",
+        "disease": "Early blight",
+        "causal_organism": "Alternaria solani / A. tomatophila",
+        "symptoms": "Older lower leaves develop brown circular spots with target-like rings and yellow halos; stems and fruit may show dark lesions.",
+        "causes_and_favorable_conditions": "Fungal pathogens survive in infected crop debris/soil and spread by splashing water; warm, humid weather and leaf wetness favor infection.",
+        "organic_non_chemical_management": "Remove lower infected leaves and crop debris; mulch to reduce soil splash; compost only if hot-composting is reliable; improve airflow. No home-made spray is a dependable cure.",
+        "chemical_treatment_caution": "If disease is progressing, use a locally registered tomato fungicide labelled for early blight (often protectant products such as chlorothalonil or copper, where permitted); rotate FRAC groups and follow label/pre-harvest interval.",
+        "prevention": "Rotate out of tomato/potato/pepper for 2–3 years; use resistant/tolerant varieties; stake/space plants; water at soil level; avoid working wet plants.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "crop": "Tomato",
+        "disease": "Late blight",
+        "causal_organism": "Phytophthora infestans (oomycete/water mold)",
+        "symptoms": "Large irregular dark brown/green-gray leaf blotches; white growth in humid weather; dark stem lesions; firm brown fruit rot.",
+        "causes_and_favorable_conditions": "Infected transplants or potato tubers, volunteer potatoes and airborne spores; cool, wet weather and long leaf-wetness periods drive rapid spread.",
+        "organic_non_chemical_management": "Remove and bag infected plants promptly; destroy volunteer potatoes and cull piles; avoid overhead irrigation. Organic copper products may suppress but do not cure; follow organic certification rules.",
+        "chemical_treatment_caution": "Urgent: use a locally registered late-blight fungicide labelled for tomato and rotate modes of action; oomycete-specific active ingredients may be needed. Apply preventively per label; no universal product/dose.",
+        "prevention": "Plant healthy transplants; scout frequently; avoid planting near potato cull piles; improve airflow; destroy infected material; follow regional late-blight alerts.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+      },
+      {
+        "crop": "Tomato",
+        "disease": "Bacterial spot",
+        "causal_organism": "Xanthomonas spp. (several species)",
+        "symptoms": "Small brown leaf spots often with yellow halos; centers may fall out; raised/scabby spots on fruit; defoliation in severe cases.",
+        "causes_and_favorable_conditions": "Bacteria carried on seed/transplants and crop residue; spread by rain splash, tools and handling; warm wet weather favors outbreaks.",
+        "organic_non_chemical_management": "Remove badly infected plants/residue; avoid handling wet plants; sanitize tools; use clean seed. Copper-based organic products may provide partial suppression only; copper resistance can occur.",
+        "chemical_treatment_caution": "Copper formulations or other bactericides only if registered and label-listed for tomato/bacterial spot in your country; efficacy can be limited. Avoid unlabelled antibiotics.",
+        "prevention": "Use certified disease-free seed/transplants; rotate 2 years away from tomato/pepper; drip irrigation; avoid overhead watering; sanitize stakes/tools; choose resistant varieties where available.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+      },
+      {
+        "crop": "Tomato",
+        "disease": "Septoria leaf spot",
+        "causal_organism": "Septoria lycopersici",
+        "symptoms": "Many small round leaf spots with pale/gray centers and dark margins, often tiny black specks; starts on lower leaves; leaves yellow and drop.",
+        "causes_and_favorable_conditions": "Fungus survives on infected debris and related weeds; spores splash from soil during rain/irrigation; prolonged leaf wetness favors disease.",
+        "organic_non_chemical_management": "Remove infected lower leaves and debris; mulch; stake plants; water at soil level; keep weeds down.",
+        "chemical_treatment_caution": "If needed, use a locally registered tomato fungicide labelled for Septoria; protectant fungicides may reduce new infections. Follow label and rotate FRAC groups.",
+        "prevention": "Rotate 2–3 years; use clean transplants; space plants; avoid overhead irrigation; remove volunteer tomatoes and nightshade weeds.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management"
+      },
+      {
+        "crop": "Tomato",
+        "disease": "Fusarium wilt",
+        "causal_organism": "Fusarium oxysporum f. sp. lycopersici",
+        "symptoms": "Yellowing of older leaves, often on one side; gradual wilt; brown vascular streaking inside lower stem when cut.",
+        "causes_and_favorable_conditions": "Soil-borne fungus persists for years; enters through roots; warm soil and infested soil/transplants favor disease.",
+        "organic_non_chemical_management": "Remove and destroy affected plants and roots; improve drainage; solarize soil in suitable hot climates; use clean tools. Biofungicides may help preventively in some systems but cannot cure wilted plants.",
+        "chemical_treatment_caution": "No reliable curative field spray once vascular wilt is established. Preventive, locally registered seed/soil biological or fungicide treatments may be options; choose resistant varieties first.",
+        "prevention": "Plant resistant varieties/rootstocks with appropriate race resistance; rotate with non-host crops; avoid moving infested soil; use clean transplants; control weeds.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/fusarium-wilt"
+      },
+      {
+        "crop": "Tomato",
+        "disease": "Anthracnose fruit rot",
+        "causal_organism": "Colletotrichum spp.",
+        "symptoms": "Small sunken circular spots on ripe fruit enlarge; salmon/pink spore masses may appear in wet weather; fruit rots.",
+        "causes_and_favorable_conditions": "Fungus survives in crop debris and can be seed-associated; spores spread by splashing water; wet conditions and ripe fruit favor infection.",
+        "organic_non_chemical_management": "Harvest promptly; remove rotting fruit; mulch; avoid overhead irrigation; rotate and remove debris.",
+        "chemical_treatment_caution": "Where disease is severe, use only a locally registered tomato fungicide labelled for anthracnose, following label timing and harvest interval.",
+        "prevention": "Use disease-free seed/transplants; rotate; stake fruit off soil; manage weeds; avoid leaving overripe fruit in field.",
+        "reliable_source_url": "https://extension.psu.edu/tomato-production"
+      }
+    ],
+    "potato": [
+      {
+        "crop": "Potato",
+        "disease": "Early blight",
+        "causal_organism": "Alternaria solani",
+        "symptoms": "Older leaves show brown spots with concentric target rings; yellowing/defoliation; tubers may have dark sunken lesions.",
+        "causes_and_favorable_conditions": "Fungus survives in infected debris/soil and volunteer hosts; spores spread by wind and rain; warm humid weather and stressed plants favor disease.",
+        "organic_non_chemical_management": "Remove volunteer potatoes and infected debris; maintain balanced fertility and irrigation; use clean seed; compost crop residue properly.",
+        "chemical_treatment_caution": "Use locally registered potato early-blight fungicide when disease risk warrants; rotate FRAC groups and obey label, resistance and pre-harvest requirements.",
+        "prevention": "Certified seed; 2–3 year rotation away from potato/tomato; control volunteers; avoid plant stress; choose tolerant cultivars; scout lower canopy.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "crop": "Potato",
+        "disease": "Late blight",
+        "causal_organism": "Phytophthora infestans",
+        "symptoms": "Water-soaked/olive-brown leaf blotches not limited by veins; white growth in humid weather; rapid foliage collapse; tubers develop brown/purple lesions and dry rot.",
+        "causes_and_favorable_conditions": "Infected seed tubers, cull piles, volunteers and windborne spores; cool wet weather favors explosive spread.",
+        "organic_non_chemical_management": "Rogue/destroy infected plants and cull piles; hill soil to protect tubers; harvest only after vines are dead and skin set; organic copper may suppress but is not a cure.",
+        "chemical_treatment_caution": "Use locally registered late-blight fungicides preventively and during risk periods; select products effective on oomycetes and rotate FRAC groups. Follow label exactly.",
+        "prevention": "Certified healthy seed; resistant varieties; destroy volunteers/cull piles; crop rotation; avoid overhead irrigation; monitor local disease warnings.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+      },
+      {
+        "crop": "Potato",
+        "disease": "Common scab",
+        "causal_organism": "Streptomyces scabies and related Streptomyces spp.",
+        "symptoms": "Rough corky raised, pitted or netted lesions on tuber skin; usually does not rot the flesh deeply.",
+        "causes_and_favorable_conditions": "Soil-borne bacteria-like actinomycetes persist in soil; dry soil during tuber initiation and susceptible varieties increase severity; high soil pH can favor common scab.",
+        "organic_non_chemical_management": "Keep soil evenly moist during tuber initiation (avoid waterlogging); add mature compost only after soil testing; do not add fresh manure; no dependable curative organic spray.",
+        "chemical_treatment_caution": "No dependable in-season chemical cure. Soil amendments or acidifying materials should be used only after soil test and local agronomy advice; avoid unlabelled soil chemicals.",
+        "prevention": "Plant scab-resistant varieties and certified seed; rotate with non-host crops; maintain even moisture at tuber set; avoid liming fields already prone to scab.",
+        "reliable_source_url": "https://extension.umn.edu/plant-diseases/potato-scab"
+      },
+      {
+        "crop": "Potato",
+        "disease": "Blackleg and soft rot",
+        "causal_organism": "Pectobacterium spp. and Dickeya spp.",
+        "symptoms": "Black, wet decay at stem base; plants yellow, wilt and may collapse; tubers develop wet, foul-smelling soft rot.",
+        "causes_and_favorable_conditions": "Bacteria carried in seed tubers and water; wounds, wet soils, poor ventilation and warm storage favor disease.",
+        "organic_non_chemical_management": "Remove diseased plants and rotting tubers; improve drainage; keep harvested tubers dry and ventilated; sanitize equipment and storage; do not save seed from affected lots.",
+        "chemical_treatment_caution": "No reliable curative field spray. Seed treatments are preventive and only where locally registered; avoid antibiotic use unless specifically authorized.",
+        "prevention": "Use certified seed; avoid cutting seed tubers when possible; disinfect cutters; plant into well-drained soil; avoid over-irrigation; store cool, dry and ventilated.",
+        "reliable_source_url": "https://www.agric.wa.gov.au/potatoes/potato-diseases-blackleg-and-soft-rot"
+      },
+      {
+        "crop": "Potato",
+        "disease": "Potato virus Y (PVY)",
+        "causal_organism": "Potato virus Y; spread mainly by aphids and infected seed tubers",
+        "symptoms": "Mosaic/mottling, leaf crinkling, yellowing, stunting; some strains cause leaf drop or tuber rings/necrotic arcs.",
+        "causes_and_favorable_conditions": "Virus carried in infected seed tubers and transmitted non-persistently by aphids; volunteer potatoes and infected weeds maintain virus.",
+        "organic_non_chemical_management": "Rogue symptomatic plants and volunteers; remove infected sources; use certified seed. Organic aphid control rarely prevents PVY because aphids can transmit it before being killed.",
+        "chemical_treatment_caution": "No chemical cures a virus in an infected plant. Insecticides generally do not reliably stop rapid non-persistent transmission; follow local vector-management guidance.",
+        "prevention": "Certified virus-tested seed; resistant varieties; remove volunteers; isolate seed plots; control weeds; rogue infected plants early.",
+        "reliable_source_url": "https://potatoes.ahdb.org.uk/knowledge-library/potato-viruses-symptoms"
+      }
+    ],
+    "corn": [
+      {
+        "crop": "Corn",
+        "disease": "Gray leaf spot",
+        "causal_organism": "Cercospora zeae-maydis / C. zeina",
+        "symptoms": "Small spots expand into long rectangular gray-brown lesions bounded by leaf veins; lower leaves affected first.",
+        "causes_and_favorable_conditions": "Fungus survives in corn residue; spores spread in humid weather; prolonged leaf wetness, warm humidity and continuous corn favor disease.",
+        "organic_non_chemical_management": "Rotate away from corn; manage residue where appropriate; use resistant hybrids; no organic spray reliably cures established lesions.",
+        "chemical_treatment_caution": "Foliar fungicide may be justified only in susceptible high-risk fields and at an economically appropriate stage; use locally registered corn fungicides, rotate FRAC groups and follow label.",
+        "prevention": "Resistant/tolerant hybrids; crop rotation; residue management; scout from lower leaves upward; avoid continuous corn where disease pressure is high.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn"
+      },
+      {
+        "crop": "Corn",
+        "disease": "Northern corn leaf blight",
+        "causal_organism": "Exserohilum turcicum",
+        "symptoms": "Long cigar/canoe-shaped gray-green lesions turn tan; begin on lower leaves and spread upward; severe blighting reduces green leaf area.",
+        "causes_and_favorable_conditions": "Fungus survives on corn residue; spores spread by wind/rain; moderate temperatures and prolonged leaf wetness favor infection.",
+        "organic_non_chemical_management": "Rotate crops; manage infected residue where appropriate; plant resistant hybrids; no proven organic curative spray.",
+        "chemical_treatment_caution": "A labelled foliar fungicide may be considered for susceptible hybrids when disease develops early and yield potential justifies it; rotate FRAC groups and follow local label.",
+        "prevention": "Use resistant hybrids; rotate with non-host crops; manage residue; scout around tasseling/silking; avoid continuous corn in high-risk fields.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight"
+      },
+      {
+        "crop": "Corn",
+        "disease": "Common rust",
+        "causal_organism": "Puccinia sorghi",
+        "symptoms": "Small elongated cinnamon-brown pustules on both leaf surfaces; pustules release rust-colored spores; severe infection yellows leaves.",
+        "causes_and_favorable_conditions": "Fungus is windborne and survives on living host plants; moderate temperatures and high humidity favor infection.",
+        "organic_non_chemical_management": "Plant resistant hybrids; remove volunteer corn where practical; no reliable organic curative spray.",
+        "chemical_treatment_caution": "Most field hybrids need no fungicide; if susceptible and severe, use a locally registered foliar fungicide only when economically justified and label-approved.",
+        "prevention": "Choose resistant hybrids; scout leaves; avoid unnecessary late planting in high-risk regions; maintain balanced crop nutrition.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn"
+      },
+      {
+        "crop": "Corn",
+        "disease": "Common smut",
+        "causal_organism": "Ustilago maydis",
+        "symptoms": "Swollen galls on ears, tassels, leaves or stalks; young galls white/silvery then rupture into dark powdery spores.",
+        "causes_and_favorable_conditions": "Fungus persists in soil and debris; infection often enters wounded, actively growing tissue; hail, wind injury and plant stress can increase risk.",
+        "organic_non_chemical_management": "Remove galls before they rupture where practical; dispose away from field; avoid injuring plants; maintain balanced fertility. No effective organic spray.",
+        "chemical_treatment_caution": "No dependable chemical control after infection; fungicides are generally ineffective against established smut.",
+        "prevention": "Plant adapted/resistant hybrids where available; avoid excess nitrogen; reduce mechanical injury; maintain balanced fertility and rotation.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/crop-production/corn/common-smut-on-corn"
+      },
+      {
+        "crop": "Corn",
+        "disease": "Goss's wilt and leaf blight",
+        "causal_organism": "Clavibacter nebraskensis",
+        "symptoms": "Long tan lesions parallel to veins with irregular margins; dark freckles and shiny dried bacterial ooze; stalk may show orange vascular tissue.",
+        "causes_and_favorable_conditions": "Bacterium survives in corn debris; enters through wounds from hail, wind or sand; warm weather and continuous corn favor disease.",
+        "organic_non_chemical_management": "Use resistant hybrids; rotate away from corn; bury residue where suitable; control grassy weeds; no curative organic spray.",
+        "chemical_treatment_caution": "No reliable curative bactericide for field infections. Use only locally registered seed treatments if specifically labelled; they do not cure infected plants.",
+        "prevention": "Resistant hybrids; crop rotation; residue management; control grass hosts; reduce plant injury and scout after storms.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/crop-production/corn/gosss-bacterial-wilt-and-leaf-blight-on-corn"
+      },
+      {
+        "crop": "Corn",
+        "disease": "Anthracnose leaf blight",
+        "causal_organism": "Colletotrichum graminicola",
+        "symptoms": "Water-soaked oval lesions with tan centers and reddish-brown borders; lesions enlarge and may blight leaves; pathogen can also cause stalk rot.",
+        "causes_and_favorable_conditions": "Fungus overwinters in corn debris and spreads by wind/splashing rain; hot wet weather favors disease.",
+        "organic_non_chemical_management": "Rotate crops; manage residue; use resistant hybrids; avoid plant stress. No dependable organic cure.",
+        "chemical_treatment_caution": "Foliar fungicide is not usually a reliable rescue treatment for this disease; use only if locally recommended and label-approved for the target disease.",
+        "prevention": "Resistant hybrids; crop rotation; residue management; scout seedlings and mature crop; avoid continuous corn in high-risk fields.",
+        "reliable_source_url": "https://extension.umn.edu/agriculture/crop-production/corn/anthracnose-leaf-blight-on-corn"
+      }
+    ]
+  },
+  "sources_and_notes": [
+    {
+      "crop": "Tomato",
+      "disease": "Early blight",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+    },
+    {
+      "crop": "Tomato",
+      "disease": "Late blight",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+    },
+    {
+      "crop": "Tomato",
+      "disease": "Bacterial spot",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+    },
+    {
+      "crop": "Tomato",
+      "disease": "Septoria leaf spot",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management"
+    },
+    {
+      "crop": "Tomato",
+      "disease": "Fusarium wilt",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/fusarium-wilt"
+    },
+    {
+      "crop": "Tomato",
+      "disease": "Anthracnose fruit rot",
+      "reference": "https://extension.psu.edu/tomato-production"
+    },
+    {
+      "crop": "Potato",
+      "disease": "Early blight",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+    },
+    {
+      "crop": "Potato",
+      "disease": "Late blight",
+      "reference": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+    },
+    {
+      "crop": "Potato",
+      "disease": "Common scab",
+      "reference": "https://extension.umn.edu/plant-diseases/potato-scab"
+    },
+    {
+      "crop": "Potato",
+      "disease": "Blackleg and soft rot",
+      "reference": "https://www.agric.wa.gov.au/potatoes/potato-diseases-blackleg-and-soft-rot"
+    },
+    {
+      "crop": "Potato",
+      "disease": "Potato virus Y (PVY)",
+      "reference": "https://potatoes.ahdb.org.uk/knowledge-library/potato-viruses-symptoms"
+    },
+    {
+      "crop": "Corn",
+      "disease": "Gray leaf spot",
+      "reference": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn"
+    },
+    {
+      "crop": "Corn",
+      "disease": "Northern corn leaf blight",
+      "reference": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight"
+    },
+    {
+      "crop": "Corn",
+      "disease": "Common rust",
+      "reference": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn"
+    },
+    {
+      "crop": "Corn",
+      "disease": "Common smut",
+      "reference": "https://extension.umn.edu/agriculture/crop-production/corn/common-smut-on-corn"
+    },
+    {
+      "crop": "Corn",
+      "disease": "Goss's wilt and leaf blight",
+      "reference": "https://extension.umn.edu/agriculture/crop-production/corn/gosss-bacterial-wilt-and-leaf-blight-on-corn"
+    },
+    {
+      "crop": "Corn",
+      "disease": "Anthracnose leaf blight",
+      "reference": "https://extension.umn.edu/agriculture/crop-production/corn/anthracnose-leaf-blight-on-corn"
+    },
+    {
+      "crop": "General",
+      "disease": "Integrated pest management (FAO)",
+      "reference": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/scpi-home/managing-ecosystems/integrated-pest-management"
+    },
+    {
+      "crop": "General",
+      "disease": "FAO potato good practices / seed health / rotation",
+      "reference": "https://www.fao.org/4/i1127e/i1127e.pdf"
+    }
+  ]
+}
