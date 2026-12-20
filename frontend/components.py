@@ -27,6 +27,11 @@ DISCLAIMER_UR = (
 )
 
 
+def _flat(html: str) -> str:
+    """Remove leading spaces and blank lines so Streamlit shows HTML, not a code block."""
+    return "\n".join(line.strip() for line in html.splitlines() if line.strip())
+
+
 # ---------------------------------------------------------------------------
 # Modern Agri-Tech Theme, Mobile-Friendly CSS & Urdu RTL Support
 # ---------------------------------------------------------------------------
@@ -365,7 +370,7 @@ def render_header(lang: str) -> None:
         badge = "🌾 Agri-Tech Decision Support"
 
     st.markdown(
-        f"""
+        _flat(f"""
         <div class="cg-hero">
             <div class="cg-hero-top">
                 <span class="cg-hero-badge">{badge}</span>
@@ -373,7 +378,7 @@ def render_header(lang: str) -> None:
             <h1>🌿 CropGuard AI</h1>
             <p>{subtitle}</p>
         </div>
-        """,
+        """),
         unsafe_allow_html=True,
     )
 
@@ -637,7 +642,7 @@ def render_advisory(advisory: Dict[str, Any], lang: str) -> None:
         ur = advisory.get("ur", {})
         steps_html = "".join(f"<li>{step}</li>" for step in ur.get("cultural_steps", []))
         st.markdown(
-            f"""
+            _flat(f"""
             <div class="cg-card">
                 <div class="cg-card-title">{title}</div>
                 {demo_html}
@@ -650,14 +655,14 @@ def render_advisory(advisory: Dict[str, Any], lang: str) -> None:
                     <p><strong>کیمیائی دوا سے متعلق نوٹ:</strong> {ur.get("chemical_note", "")}</p>
                 </div>
             </div>
-            """,
+            """),
             unsafe_allow_html=True,
         )
     else:
         en = advisory.get("en", {})
         steps_html = "".join(f"<li>{step}</li>" for step in en.get("cultural_steps", []))
         st.markdown(
-            f"""
+            _flat(f"""
             <div class="cg-card">
                 <div class="cg-card-title">{title}</div>
                 {demo_html}
@@ -672,6 +677,6 @@ def render_advisory(advisory: Dict[str, Any], lang: str) -> None:
                     <p style="margin-bottom:0;"><strong>Chemical Safety Note:</strong> {en.get("chemical_note", "")}</p>
                 </div>
             </div>
-            """,
+            """),
             unsafe_allow_html=True,
         )
